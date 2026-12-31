@@ -550,8 +550,8 @@
 <text x="12" y="154" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#55ffff">. Website: </tspan><tspan fill="#2e4c38">...........</tspan><tspan fill="#e6edf3"> https://portfolio.norya-studio.fr/</tspan></text>
 <text x="12" y="172" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#55ffff">. GitHub: </tspan><tspan fill="#2e4c38">.........................</tspan><tspan fill="#e6edf3"> github.com/angelo-ags</tspan></text>
 <text x="12" y="198" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#1a2e22">─</tspan><tspan fill="#00ff88"> GitHub Stats </tspan><tspan fill="#1a2e22">──────────────────────────────────────────</tspan></text>
-<text x="12" y="216" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#55ffff">. Repos: </tspan><tspan fill="#2e4c38">................</tspan><tspan fill="#00ff88"> 7</tspan><tspan fill="#1a2e22"> | </tspan><tspan fill="#55ffff">. Stars: </tspan><tspan fill="#2e4c38">................</tspan><tspan fill="#00ff88"> 0</tspan></text>
-<text x="12" y="234" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#55ffff">. Commits: </tspan><tspan fill="#2e4c38">............</tspan><tspan fill="#00ff88"> 111</tspan><tspan fill="#1a2e22"> | </tspan><tspan fill="#55ffff">. Followers: </tspan><tspan fill="#2e4c38">............</tspan><tspan fill="#00ff88"> 1</tspan></text>
+<text x="12" y="216" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#55ffff">. Repos: </tspan><tspan fill="#2e4c38">................</tspan><tspan fill="#00ff88"> 8</tspan><tspan fill="#1a2e22"> | </tspan><tspan fill="#55ffff">. Stars: </tspan><tspan fill="#2e4c38">................</tspan><tspan fill="#00ff88"> 0</tspan></text>
+<text x="12" y="234" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#55ffff">. Commits: </tspan><tspan fill="#2e4c38">............</tspan><tspan fill="#00ff88"> 120</tspan><tspan fill="#1a2e22"> | </tspan><tspan fill="#55ffff">. Followers: </tspan><tspan fill="#2e4c38">............</tspan><tspan fill="#00ff88"> 1</tspan></text>
 <text x="12" y="252" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#55ffff">. Following: </tspan><tspan fill="#2e4c38">..........................................</tspan><tspan fill="#00ff88"> 5</tspan></text>
           </g>
         
@@ -651,7 +651,7 @@
           <text x="0" y="30" font-family="'JetBrains Mono', monospace" font-size="9" fill="#7a7a7a" letter-spacing="2">STARS</text>
         </g>
         <g transform="translate(268, 48)">
-          <text x="0" y="18" font-family="'JetBrains Mono', monospace" font-size="13" fill="#c5ff4a">[ 7 ]</text>
+          <text x="0" y="18" font-family="'JetBrains Mono', monospace" font-size="13" fill="#c5ff4a">[ 8 ]</text>
           <text x="0" y="30" font-family="'JetBrains Mono', monospace" font-size="9" fill="#7a7a7a" letter-spacing="2">REPOS</text>
         </g>
         <g transform="translate(24, 88)">
